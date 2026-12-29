@@ -1,0 +1,4 @@
+// Native part of ncal: the C library calls behind its extern fns.
+c_sources = ["ncal_sys.c"];
+c_libs = ["ncurses"];
+output = "ncal";
